@@ -1,0 +1,28 @@
+a = []
+while True:
+    n = input("Asisten awal: ")
+    if n == "cukup":
+        break
+    a.append(n)
+awal = tuple(a)
+
+tambahan = input("Asisten tambahan: ")
+akhir = awal + (tambahan,)
+
+h = []
+while True:
+    n = input("Hari: ")
+    if n == "cukup":
+        break
+    h.append(n)
+hari = tuple(h)
+
+ak = input("Asisten pengecualian: ")
+hk = input("Hari pengecualian: ")
+
+for x in akhir:
+    for y in hari:
+        if x == ak and y == hk:
+            continue
+        print(x, "-", y)
+        
